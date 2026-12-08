@@ -110,7 +110,7 @@ Add your actual findings here:
 
 Add your Power BI dashboard screenshots here.
 
-![Dashboard Preview](images/dashboard.png)
+![image alt](https://github.com/rahulbhatt321/Business_Analysis/blob/e151126d6cde071900113977af6fb81ca288700a/Screenshot.png)
 
 ## 💡 Conclusion
 
