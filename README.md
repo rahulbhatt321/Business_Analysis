@@ -31,14 +31,7 @@ The goal is to transform raw business data into actionable insights using data a
 - Identify business growth opportunities.
 - Present insights through interactive dashboards.
 
-## 📂 Project Files
 
-| File | Description |
-|---|---|
-| Untitled.ipynb | Python analysis notebook |
-| e-commerce.pbix | Power BI dashboard |
-| Dataset | Business analysis data |
-| images | Project visualizations |
 
 ## 📈 Key Business Insights
 
@@ -52,7 +45,8 @@ Add your actual findings here:
 
 ## 📊 Dashboard Preview
 
-Add your Power BI dashboard screenshots here.
+![image alt](https://github.com/rahulbhatt321/Business_Analysis/blob/e151126d6cde071900113977af6fb81ca288700a/Screenshot.png)
+
 
 
 # 📊 Business Analysis Project
@@ -106,11 +100,6 @@ Add your actual findings here:
 - Customer purchasing behavior.
 - Business performance and growth opportunities.
 
-## 📊 Dashboard Preview
-
-Add your Power BI dashboard screenshots here.
-
-![image alt](https://github.com/rahulbhatt321/Business_Analysis/blob/e151126d6cde071900113977af6fb81ca288700a/Screenshot.png)
 
 ## 💡 Conclusion
 
